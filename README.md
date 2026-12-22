@@ -7,7 +7,8 @@
 Shatteringly Crisp Scallion Oil: one sentence naming the single best
 upgrade for a packet of instant noodles — scallions sizzled in a
 spoonful of oil until deeply golden, spooned over with their crackling
-shards.
+shards. The program writes that one sentence to `/output/entry.txt`,
+ready to read exactly as the judges will see it.
 
 ## Run it
 
